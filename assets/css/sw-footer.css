@@ -1,0 +1,44 @@
+/* SpaceWorks common admin footer (design C, 2026-12-12). Loaded on the plugin's own screens only. */
+#wpbody-content { padding-bottom: 130px; }
+#wpfooter { padding: 10px 20px 12px; }
+#wpfooter #footer-left { float: none; display: block; margin: 0 0 6px; }
+#wpfooter #footer-upgrade { float: none; text-align: right; font-size: 12px; color: #8c8f94; }
+.sw-plugin-footer {
+	display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px;
+	box-sizing: border-box; padding: 14px 20px; background: #fff; color: #50575e;
+	border: 1px solid #dcdcde; border-top: 3px solid #050b10; border-radius: 8px;
+	font-size: 13px; line-height: 1.5; font-style: normal;
+}
+.sw-plugin-footer a { text-decoration: none; }
+.sw-plugin-footer a:focus { box-shadow: 0 0 0 2px #00acc1; outline: 2px solid transparent; border-radius: 3px; }
+.sw-plugin-footer__brand { display: flex; align-items: center; gap: 12px; }
+.sw-plugin-footer__mark {
+	display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; flex: none;
+	background: #050b10; color: #fff; border-radius: 7px; position: relative;
+	font: 600 14px/1 "Bodoni 72", "Bodoni MT", Didot, Georgia, serif; letter-spacing: .02em;
+}
+.sw-plugin-footer__mark::after { content: ""; position: absolute; top: 4px; right: 4px; width: 4px; height: 4px; border-radius: 50%; background: #00acc1; }
+.sw-plugin-footer__who { display: flex; flex-direction: column; gap: 1px; }
+.sw-plugin-footer__name { color: #050b10; font-weight: 600; }
+.sw-plugin-footer__ver { color: #8c8f94; font-weight: 400; }
+.sw-plugin-footer__dev { font-size: 12px; }
+.sw-plugin-footer__devlink { color: #050b10; text-decoration: underline !important; text-decoration-color: #00acc1 !important; text-underline-offset: 3px; }
+.sw-plugin-footer__links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px; }
+.sw-plugin-footer__link { display: inline-flex; align-items: center; gap: 7px; color: #1d2327; }
+.sw-plugin-footer__link:hover, .sw-plugin-footer__donate-link:hover { color: #00838f; text-decoration: underline; }
+.sw-plugin-footer__icon { flex: none; stroke: #00acc1; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.sw-plugin-footer__donate-label .sw-plugin-footer__icon { fill: #00acc1; stroke: none; }
+.sw-plugin-footer__donate { display: inline-flex; align-items: stretch; border: 1px solid #050b10; border-radius: 6px; overflow: hidden; }
+.sw-plugin-footer__donate-label { display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; background: #050b10; color: #fff; font-weight: 600; }
+.sw-plugin-footer__donate-link { display: inline-flex; align-items: center; padding: 5px 12px; color: #1d2327; }
+.sw-plugin-footer__donate-link + .sw-plugin-footer__donate-link { border-left: 1px solid #dcdcde; }
+@media screen and (max-width: 782px) {
+	/* Let the footer follow the content instead of guessing its height (stg 2026-12-12: a fixed padding left a 245px gap). */
+	#wpbody-content { padding-bottom: 20px; }
+	#wpfooter { position: static; }
+}
+@media screen and (max-width: 480px) {
+	.sw-plugin-footer__donate { flex-wrap: wrap; width: 100%; }
+	.sw-plugin-footer__donate-label { flex-basis: 100%; justify-content: center; }
+	.sw-plugin-footer__donate-link { flex: 1 1 0; justify-content: center; white-space: nowrap; }
+}
